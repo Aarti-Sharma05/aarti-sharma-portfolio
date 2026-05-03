@@ -57,4 +57,51 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
     }
+
+    // AJAX Form Submission for Web3Forms
+    const contactForm = document.getElementById('portfolio-contact-form');
+    const successMessage = document.getElementById('contact-success');
+
+    if (contactForm && successMessage) {
+        contactForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const form = e.target;
+            const button = document.getElementById('submit-btn');
+            const originalText = button.textContent;
+            
+            button.disabled = true;
+            button.textContent = 'Sending...';
+            
+            const formData = new FormData(form);
+            const object = Object.fromEntries(formData);
+            const json = JSON.stringify(object);
+
+            try {
+                const response = await fetch(form.action, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Accept': 'application/json'
+                    },
+                    body: json
+                });
+                
+                const result = await response.json();
+                
+                if (response.status === 200) {
+                    // Hide form and show success message
+                    form.style.display = 'none';
+                    successMessage.style.display = 'block';
+                    successMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                } else {
+                    throw new Error(result.message || 'Form submission failed');
+                }
+            } catch (error) {
+                button.disabled = false;
+                button.textContent = originalText;
+                console.error('Form Error:', error);
+                alert('Oops! There was a problem sending your message. Please try again.');
+            }
+        });
+    }
 });

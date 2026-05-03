@@ -396,25 +396,29 @@
         <p class="contact-desc">
         If you want to talk about engineering ideas, or something interesting you’re building, feel free to reach out.</p>
         
-        <form action="https://formsubmit.co/aartipokhrel05@gmail.com" method="POST">
-            <!-- FormSubmit configuration -->
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_subject" value="New Portfolio Contact!">
-            <input type="hidden" name="_next" value="https://yourdomain.com/thanks.html"> <!-- Optional: Add a thanks page later -->
+        <div id="contact-success" style="display: none; background: #0a0a0a; border: 1px solid var(--accent); padding: 2.5rem; border-radius: 4px; text-align: center; margin-top: 2rem;">
+            <p style="color: var(--accent); font-family: monospace; font-size: 1.1rem; margin-bottom: 0;">Thanks! Your message has been sent successfully.<br>I'll get back to you soon.</p>
+        </div>
+
+        <form id="portfolio-contact-form" action="https://api.web3forms.com/submit" method="POST">
+            <!-- Web3Forms configuration -->
+            <input type="hidden" name="access_key" value="9ad83f1c-b7da-42ab-9d20-324465d946c8">
+            <input type="hidden" name="subject" value="New Portfolio Contact!">
+            <input type="checkbox" name="botcheck" style="display: none;">
             
             <div class="form-group">
-                <input type="text" id="name" name="name" required placeholder=" " aria-required="true">
+                <input type="text" id="name" name="name" required placeholder=" ">
                 <label for="name">Name</label>
             </div>
             <div class="form-group">
-                <input type="email" id="email" name="email" required placeholder=" " aria-required="true">
+                <input type="email" id="email" name="email" required placeholder=" ">
                 <label for="email">Email</label>
             </div>
             <div class="form-group">
-                <textarea id="message" name="message" required minlength="10" placeholder=" " aria-required="true"></textarea>
+                <textarea id="message" name="message" required minlength="10" placeholder=" "></textarea>
                 <label for="message">Message</label>
             </div>
-            <button type="submit" class="btn" style="width: fit-content; border-radius: 30px; padding: 0.6rem 1.5rem; font-size: 0.85rem; cursor: pointer;">Send Message</button>
+            <button type="submit" id="submit-btn" class="btn" style="width: fit-content; border-radius: 30px; padding: 0.6rem 1.5rem; font-size: 0.85rem; cursor: pointer;">Send Message</button>
         </form>
     </section>
 
