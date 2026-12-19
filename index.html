@@ -1,254 +1,854 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Aarti Sharma - Backend Engineer</title>
-    <meta name="description" content="Portfolio of Aarti Sharma, a backend engineer specializing in scalable systems and APIs.">
+    <meta name="description"
+        content="Portfolio of Aarti Sharma, a backend engineer specializing in scalable systems and APIs.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
+
 <body>
 
     <nav>
-        <div class="logo">AS</div>
-        <div class="hamburger">
-            <div class="line"></div>
-            <div class="line"></div>
-            <div class="line"></div>
+        <div class="nav-inner">
+            <div class="logo">AS</div>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#work">Work</a></li>
+                <li><a href="#engineering">Engineering</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="assets/Aarti_Sharma_Resume_Software_Engineer.pdf" target="_blank" rel="noopener noreferrer"
+                        class="nav-resume-btn">Resume <span aria-hidden="true">↓</span></a></li>
+            </ul>
         </div>
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#work">Work</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
     </nav>
 
     <!-- Home Section -->
     <section id="home">
-        <p class="hero-greeting">Hi, my name is</p>
-        <h1><span class="typing-text" data-text="Aarti Sharma."></span><span class="cursor">|</span></h1>
-        <p class="hero-description">
-            Backend engineer with 1.6 years of experience building production SaaS and real-time backend systems.Building realtime communication systems, backend orchestration, and production-grade integrations.
-        </p>
-        <div class="btn-container" style="margin-top: 2rem;">
-            <a href="assets/Aarti Sharma Resume (1).pdf" target="_blank" class="btn btn-hero">Download Resume</a>
-            <a href="#work" class="btn btn-hero">View Work</a>
+        <div class="hero-copy">
+            <p class="hero-greeting">
+                <span class="hero-status-dot" aria-hidden="true"></span>
+                SOFTWARE ENGINEER <span class="hero-greeting-divider">/</span> BACKEND
+            </p>
+
+            <h1>
+                <span class="typing-text" data-text="Building backend systems for real-world products.">Building backend
+                    systems for real-world products.</span>
+                <span class="cursor" aria-hidden="true">|</span>
+            </h1>
+
+            <p class="hero-description">
+                Backend engineer shipping production-grade APIs, real-time workflows, and LLM-powered products.
+                From RAG pipelines to fallback-safe voice AI, I build systems that stay fast, accurate, and reliable
+                under real traffic.
+            </p>
+
+            <div class="btn-container hero-actions">
+                <a href="#work" class="btn hero-primary-btn">Explore My Work <span aria-hidden="true">↗</span></a>
+            </div>
+
+            <p class="hero-location">PYTHON <span aria-hidden="true">·</span>BACKEND SYSTEMS <span
+                    aria-hidden="true">·</span>OPEN TO ROLES </p>
         </div>
-        <div class="home-features-grid">
-            <div class="card home-card">
-                <h3 class="home-card-title">80% Lower Latency (< 500ms)</h3>
-                <p class="home-card-desc">Optimized backend responsiveness using caching and asynchronous task processing.</p>
+
+        <div class="hero-terminal" aria-label="Terminal-style summary of Aarti Sharma's engineering profile">
+            <div class="terminal-topbar">
+                <div class="terminal-window-controls" aria-hidden="true">
+                    <span class="terminal-control terminal-control-red"></span>
+                    <span class="terminal-control terminal-control-yellow"></span>
+                    <span class="terminal-control terminal-control-green"></span>
+                </div>
+                <span class="terminal-title">aarti@engineer ~</span>
+                <span class="terminal-topbar-spacer" aria-hidden="true"></span>
             </div>
-            <div class="card home-card">
-                <h3 class="home-card-title">Realtime Voice Infrastructure</h3>
-                <p class="home-card-desc">Built real-time backend communication for AI voice workflows using WebSockets, streaming events, and low-latency service coordination.</p>
+
+            <div class="terminal-body">
+                <div class="terminal-line"><span class="terminal-prompt">$</span><span
+                        class="terminal-command">whoami</span></div>
+                <div class="terminal-output">Aarti Sharma</div>
+
+                <div class="terminal-line"><span class="terminal-prompt">$</span><span
+                        class="terminal-command">role</span></div>
+                <div class="terminal-output">Software Engineer</div>
+
+                <div class="terminal-line"><span class="terminal-prompt">$</span><span class="terminal-command">stack
+                        --primary</span></div>
+                <div class="terminal-output">Python · FastAPI · Django · PostgreSQL</div>
+
+                <div class="terminal-line"><span class="terminal-prompt">$</span><span
+                        class="terminal-command">working-with</span></div>
+                <div class="terminal-output">Redis · Celery · WebSockets · AWS</div>
+
+                <div class="terminal-line"><span class="terminal-prompt">$</span><span
+                        class="terminal-command">ai-in-production</span></div>
+                <div class="terminal-output terminal-output-indent">LLM integrations · RAG · MCP tools</div>
+
+                <div class="terminal-line"><span class="terminal-prompt">$</span><span
+                        class="terminal-command">status</span></div>
+                <div class="terminal-output terminal-output-accent"> Open to software engineering roles</div>
+                <div class="terminal-ready"><span class="terminal-prompt">$</span><span class="terminal-caret"
+                        aria-hidden="true"></span></div>
             </div>
-            <div class="card home-card">
-                <h3 class="home-card-title">Telephony Workflows</h3>
-                <p class="home-card-desc">Integrated SIP-based inbound and outbound virtual calling flows for automated voice interactions.</p>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item">
+                <span class="stat-number">1.8+</span>
+                <span class="stat-label">Years Experience</span>
             </div>
-            <div class="card home-card">
-                <h3 class="home-card-title">Async Orchestration</h3>
-                <p class="home-card-desc">Designed background task pipelines, webhooks, and external service coordination across production systems.</p>
+
+            <div class="stat-item">
+                <span class="stat-number">70% </span>
+                <span class="stat-label">Lower Latency</span>
+            </div>
+
+            <div class="stat-item">
+                <span class="stat-number">30+</span>
+                <span class="stat-label">Modules Delivered</span>
+            </div>
+
+            <div class="stat-item">
+                <span class="stat-number">03</span>
+                <span class="stat-label">Communication Channels</span>
             </div>
         </div>
     </section>
 
     <!-- Work Section -->
     <section id="work">
-        <h2>Work</h2>
+        <h2>Work Experience</h2>
         <div class="work-container">
-            <div class="card work-card">
+            <div class="work-card">
                 <div class="work-header-row">
                     <div>
                         <h3 class="work-title">Software Developer</h3>
                         <p class="subtitle work-company">LDT TECHNOLOGY PRIVATE LIMITED</p>
                     </div>
-                    <div class="work-date">July 2025 &mdash; Present</div>
+                    <div class="work-date">July 2025 &mdash; Sept 2026</div>
                 </div>
-                
+
                 <!-- The Product -->
                 <div class="work-section-block">
                     <p class="work-product-desc" style="margin-bottom: 1.5rem;">
-                        <strong class="accent-text">VoiceQuik</strong> — A SaaS lead qualification system deploying web, voice, and WhatsApp AI agents to autonomously handle business calls and CRM workflows.
+                        <strong class="accent-text">VoiceQuik</strong> — AI agents that qualify leads and run CRM
+                        workflows
                     </p>
                     <p class="work-product-desc" style="margin-bottom: 1.5rem;">
-                        Built continuous audio streaming pipelines using persistent WebSocket connections between clients, backend services, and LLM providers. Integrated webhook-driven telephony flows, short-lived session management, transcript persistence, and asynchronous campaign execution for production workloads.
+                        A multi-tenant SaaS where web, voice, and WhatsApp agents handle business conversations and
+                        update the client's CRM with no human involved. I owned the real-time backend and the
+                        integration layer.
+                    </p>
+                    <p class="hero-location">70% lower telephony latency <span aria-hidden="true">·</span>Any standard
+                        CRM in ~30 min (was 2–3 days) <spanaria-hidden="true">·</span>3 channels, 1 orchestration layer
                     </p>
 
                     <!-- System Architecture Flow Dropdown -->
-                    <details style="margin-bottom: 2.5rem; cursor: pointer;">
-                        <summary style="font-size: 0.85rem; color: var(--text-muted); font-family: monospace; outline: none; list-style: none;">
-                            <span style="border-bottom: 1px dashed var(--border-color);">[+] Deep dive into architecture</span>
-                        </summary>
-                        <div style="background: #0a0a0a; border: 1px solid var(--border-color); padding: 2rem 1.5rem; border-radius: 4px; margin-top: 1.5rem; color: var(--text-muted);">
-                            <!-- CSS Based Diagram -->
-                            <div style="display: flex; flex-direction: column; align-items: center; gap: 0; width: 100%;">
-                                
-                                <!-- Incoming Call -->
-                                <div style="padding: 0.5rem 1rem; border: 1px solid var(--border-color); border-radius: 4px; font-size: 0.8rem; color: var(--text-main); background: #111; font-family: monospace;">Incoming Call</div>
-                                <div style="width: 1px; height: 20px; background: var(--border-color);"></div>
-                                
-                                <!-- Twilio -->
-                                <div style="padding: 0.5rem 1rem; border: 1px solid var(--border-color); border-radius: 4px; font-size: 0.8rem; color: var(--text-main); background: #111; font-family: monospace;">Twilio Webhook</div>
-                                <div style="width: 1px; height: 20px; background: var(--border-color);"></div>
-                                
-                                <!-- Orchestrator -->
-                                <div style="padding: 0.7rem 1.5rem; border: 1px solid var(--accent); border-radius: 4px; font-size: 0.85rem; font-weight: 600; color: var(--text-main); background: #1a1a1a; font-family: monospace; letter-spacing: 0.5px; text-align: center;">Backend Orchestrator</div>
-                                
-                                <!-- Branching Section -->
-                                <div style="display: flex; gap: 1rem; width: 100%; justify-content: center; margin-top: 0; position: relative; padding-top: 20px; flex-wrap: wrap;">
-                                    <!-- Horizontal Connector (Hidden on wrap) -->
-                                    <div class="diag-h-line" style="position: absolute; top: 0; left: 15%; right: 15%; height: 1px; background: var(--border-color);"></div>
-                                    <!-- Vertical Center Connector -->
-                                    <div style="position: absolute; top: -20px; left: 50%; width: 1px; height: 20px; background: var(--border-color);"></div>
-
-                                    <!-- Media Stream -->
-                                    <div style="display: flex; flex-direction: column; align-items: center; flex: 1; min-width: 140px;">
-                                        <div style="width: 1px; height: 20px; background: var(--border-color);"></div>
-                                        <div style="padding: 0.5rem; border: 1px solid var(--border-color); border-radius: 4px; font-size: 0.7rem; color: var(--text-muted); background: #050505; text-align: center; width: 100%; font-family: monospace;">Media Stream<br>WebSocket</div>
-                                    </div>
-
-                                    <!-- Realtime AI -->
-                                    <div style="display: flex; flex-direction: column; align-items: center; flex: 1.2; min-width: 160px;">
-                                        <div style="width: 1px; height: 20px; background: var(--border-color);"></div>
-                                        <div style="padding: 0.5rem; border: 1px solid var(--accent); border-radius: 4px; font-size: 0.7rem; color: var(--text-main); background: #111; text-align: center; width: 100%; font-family: monospace;">Realtime AI Socket<br>(OpenAI)</div>
-                                        <div style="width: 1px; height: 15px; background: var(--border-color);"></div>
-                                        <div style="padding: 0.3rem 0.6rem; border: 1px dashed var(--border-color); border-radius: 4px; font-size: 0.65rem; color: var(--text-muted); font-family: monospace;">Response Generation</div>
-                                    </div>
-
-                                    <!-- TTS -->
-                                    <div style="display: flex; flex-direction: column; align-items: center; flex: 1; min-width: 140px;">
-                                        <div style="width: 1px; height: 20px; background: var(--border-color);"></div>
-                                        <div style="padding: 0.5rem; border: 1px solid var(--border-color); border-radius: 4px; font-size: 0.7rem; color: var(--text-muted); background: #050505; text-align: center; width: 100%; font-family: monospace;">TTS Engine<br>(ElevenLabs)</div>
-                                    </div>
-                                </div>
-
-                                <div style="width: 1px; height: 25px; background: var(--border-color);"></div>
-                                <div style="padding: 0.5rem 1rem; border: 1px solid var(--border-color); border-radius: 4px; font-size: 0.8rem; color: var(--accent); background: #111; font-family: monospace; text-align: center;">Audio Streamed to Call</div>
-
-                                <!-- Lower Layers -->
-                                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; width: 100%; margin-top: 2.5rem;">
-                                    <div style="padding: 1rem; background: #050505; border: 1px solid var(--border-color); border-radius: 4px;">
-                                        <div style="font-size: 0.75rem; color: var(--text-main); font-weight: 600; margin-bottom: 0.5rem; font-family: monospace;">State & Persistence</div>
-                                        <div style="font-size: 0.7rem; line-height: 1.5; font-family: monospace;">
-                                            Redis &rarr; Session State<br>
-                                            PostgreSQL &rarr; Transcripts metadata/file path
-                                        </div>
-                                    </div>
-                                    <div style="padding: 1rem; background: #050505; border: 1px solid var(--border-color); border-radius: 4px;">
-                                        <div style="font-size: 0.75rem; color: var(--text-main); font-weight: 600; margin-bottom: 0.5rem; font-family: monospace;">Async Layer</div>
-                                        <div style="font-size: 0.7rem; line-height: 1.5; font-family: monospace;">
-                                            Celery &rarr; Bulk Ingestion<br>
-                                            Cron &rarr; Scheduled Tasks
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <p style="font-size: 0.75rem; font-style: italic; color: var(--text-muted); margin-top: 2rem; line-height: 1.6; width: 100%;">
-                                The platform also supports web and WhatsApp agents using the same orchestration layer, with transport and session handling varying by interaction channel.
+                    <details class="vq-arch-details">
+                        <summary class="vq-arch-toggle">[+] How a call flows through the system</summary>
+                        <div class="vq-arch-panel">
+                            <p class="vq-arch-summary">
+                                Real-time voice pipeline: caller &rarr; Twilio &rarr; orchestrator &rarr; OpenAI
+                                Realtime &rarr; ElevenLabs &rarr; caller, with RAG, tool calls and fallbacks.
+                                <span class="accent-text">70% lower latency.</span>
                             </p>
 
-                            <!-- Challenges -->
-                            <div style="margin-top: 3rem; border-top: 1px solid var(--border-color); padding-top: 2rem;">
-                                <h4 class="work-column-title">Technical Challenges & Solutions</h4>
-                                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.5rem; width: 100%;">
-                                    <div>
-                                        <strong style="color: var(--text-main); font-size: 0.95rem; display: block; margin-bottom: 0.3rem;">Audio compatibility</strong>
-                                        <p style="font-size: 0.85rem; line-height: 1.6; margin-bottom: 0; color: var(--text-muted);">Switched telephony stream encoding from PCM16 to G.711 μ-law to match network media expectations.</p>
+                            <!-- Numbered Left-to-Right Critical Path -->
+                            <div class="vq-pipeline" role="list" aria-label="VoiceQuik real-time call pipeline">
+                                <div class="vq-step" role="listitem" tabindex="0"
+                                    data-tooltip="User initiates or receives a phone call">
+                                    <span class="vq-step-badge">1</span>
+                                    <div class="vq-step-title">Caller</div>
+                                    <div class="vq-step-sub">Inbound / outbound</div>
+                                </div>
+
+                                <div class="vq-arrow" aria-hidden="true">
+                                    <span class="vq-arrow-label">PSTN / SIP</span>
+                                    <span class="vq-arrow-glyph">&rarr;</span>
+                                </div>
+
+                                <div class="vq-step" role="listitem" tabindex="0"
+                                    data-tooltip="Handles telephony webhooks and G.711 μ-law media stream">
+                                    <span class="vq-step-badge">2</span>
+                                    <div class="vq-step-title">Twilio</div>
+                                    <div class="vq-step-sub">Webhook + media stream, G.711 &mu;-law</div>
+                                </div>
+
+                                <div class="vq-arrow" aria-hidden="true">
+                                    <span class="vq-arrow-label">audio stream</span>
+                                    <span class="vq-arrow-glyph">&rarr;</span>
+                                </div>
+
+                                <div class="vq-step vq-step-core" role="listitem" tabindex="0"
+                                    data-tooltip="Routes audio, runs RAG, triggers CRM tools, and manages call state">
+                                    <span class="vq-step-badge">3</span>
+                                    <div class="vq-step-title">Backend Orchestrator</div>
+                                    <div class="vq-step-sub">FastAPI &middot; Session &amp; tool router</div>
+                                </div>
+
+                                <div class="vq-arrow" aria-hidden="true">
+                                    <span class="vq-arrow-label">persistent WS</span>
+                                    <span class="vq-arrow-glyph">&#8644;</span>
+                                </div>
+
+                                <div class="vq-step" role="listitem" tabindex="0"
+                                    data-tooltip="Streams bidirectional audio and generates grounded responses">
+                                    <span class="vq-step-badge">4</span>
+                                    <div class="vq-step-title">OpenAI Realtime</div>
+                                    <div class="vq-step-sub">Persistent WebSocket</div>
+                                </div>
+
+                                <div class="vq-arrow" aria-hidden="true">
+                                    <span class="vq-arrow-label">response</span>
+                                    <span class="vq-arrow-glyph">&rarr;</span>
+                                </div>
+
+                                <div class="vq-step" role="listitem" tabindex="0"
+                                    data-tooltip="Synthesizes natural voice and streams audio back to the caller">
+                                    <span class="vq-step-badge">5</span>
+                                    <div class="vq-step-title">ElevenLabs TTS</div>
+                                    <div class="vq-step-sub">Audio streamed back to caller</div>
+                                </div>
+                            </div>
+
+                            <!-- Orchestrator Capability Chips -->
+                            <div class="vq-chips-row">
+                                <span class="vq-chips-label">Orchestrator capabilities:</span>
+                                <div class="vq-chips">
+                                    <span class="vq-chip">RAG lookup (vector search)</span>
+                                    <span class="vq-chip">MCP tool calls &rarr; CRM (config-driven OAuth 2.0
+                                        engine, any standard CRM)</span>
+                                    <span class="vq-chip">Call control (hang-up via session update)</span>
+                                </div>
+                            </div>
+
+                            <!-- Reliability Lane (Amber) -->
+                            <div class="vq-reliability-lane">
+                                <span class="vq-lane-tag">Reliability</span>
+                                <p class="vq-lane-text">
+                                    Fallback transcription model when transcript confidence is low, plus
+                                    hallucination safeguards (grounded RAG responses &amp; guardrails).
+                                </p>
+                            </div>
+
+                            <!-- Side Systems Row -->
+                            <div class="vq-side-systems">
+                                <span class="vq-side-label">Side systems</span>
+                                <div class="vq-side-grid">
+                                    <div class="vq-side-item"><strong>Redis</strong> <span>Session state</span>
                                     </div>
-                                    <div>
-                                        <strong style="color: var(--text-main); font-size: 0.95rem; display: block; margin-bottom: 0.3rem;">Voice quality</strong>
-                                        <p style="font-size: 0.85rem; line-height: 1.6; margin-bottom: 0; color: var(--text-muted);">Integrated ElevenLabs TTS to improve conversational naturalness while preserving response latency.</p>
-                                    </div>
-                                    <div>
-                                        <strong style="color: var(--text-main); font-size: 0.95rem; display: block; margin-bottom: 0.3rem;">Throughput</strong>
-                                        <p style="font-size: 0.85rem; line-height: 1.6; margin-bottom: 0; color: var(--text-muted);">Moved bulk campaign ingestion to Celery background workers to avoid blocking request paths.</p>
-                                    </div>
-                                    <div>
-                                        <strong style="color: var(--text-main); font-size: 0.95rem; display: block; margin-bottom: 0.3rem;">Call control</strong>
-                                        <p style="font-size: 0.85rem; line-height: 1.6; margin-bottom: 0; color: var(--text-muted);">Added tool-driven call control such as hang-up handling through session configuration updates.</p>
+                                    <div class="vq-side-item"><strong>PostgreSQL</strong> <span>Transcripts +
+                                            metadata</span></div>
+                                    <div class="vq-side-item"><strong>Celery</strong> <span>Bulk
+                                            campaigns</span></div>
+                                    <div class="vq-side-item"><strong>Cron</strong> <span>Scheduled tasks</span>
                                     </div>
                                 </div>
                             </div>
+
+                            <p class="vq-arch-note">
+                                Web and WhatsApp agents reuse the same orchestration layer; only transport and
+                                session handling change.
+                            </p>
+
+                            <a href="#engineering" class="vq-arch-footer-link">See the engineering decisions
+                                behind this &rarr;</a>
                         </div>
                     </details>
-                </div>
 
-                <div class="work-details-grid" style="grid-template-columns: 1fr; gap: 2.5rem;">
-                    <!-- Selected engineering work -->
-                    <div>
-                        <h4 class="work-column-title">Engineering Ownership</h4>
-                        <ul class="work-list">
-                            <li class="work-list-item"><span class="work-list-bullet">▹</span> Built bidirectional realtime audio streaming over persistent WebSocket connections between telephony clients, backend orchestration, and LLM providers.</li>
-                            <li class="work-list-item"><span class="work-list-bullet">▹</span> Implemented webhook-driven inbound call orchestration using Twilio media streams for realtime telephony handling.</li>
-                            <li class="work-list-item"><span class="work-list-bullet">▹</span>Replaced default model voice output with ElevenLabs TTS to improve conversational naturalness while preserving acceptable response latency.</li>
-                            <li class="work-list-item"><span class="work-list-bullet">▹</span> Built asynchronous campaign ingestion and scheduled execution pipelines using Celery to avoid blocking synchronous request paths.</li>
-                        </ul>
-                    </div>
-
+                    <!-- Challenges -->
+                    <!-- <div
+                                style="margin-top: 3rem; border-top: 1px solid var(--border-color); padding-top: 2rem;">
+                                <h4 class="work-column-title">Technical Challenges & Solutions</h4>
+                                <div
+                                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1.5rem; width: 100%;">
+                                    <div>
+                                        <strong
+                                            style="color: var(--text-main); font-size: 0.95rem; display: block; margin-bottom: 0.3rem;">Audio
+                                            compatibility</strong>
+                                        <p
+                                            style="font-size: 0.85rem; line-height: 1.6; margin-bottom: 0; color: var(--text-muted);">
+                                            Switched telephony stream encoding from PCM16 to G.711 μ-law to match
+                                            network media expectations.</p>
+                                    </div>
+                                    <div>
+                                        <strong
+                                            style="color: var(--text-main); font-size: 0.95rem; display: block; margin-bottom: 0.3rem;">Voice
+                                            quality</strong>
+                                        <p
+                                            style="font-size: 0.85rem; line-height: 1.6; margin-bottom: 0; color: var(--text-muted);">
+                                            Integrated ElevenLabs TTS to improve conversational naturalness while
+                                            preserving response latency.</p>
+                                    </div>
+                                    <div>
+                                        <strong
+                                            style="color: var(--text-main); font-size: 0.95rem; display: block; margin-bottom: 0.3rem;">Throughput</strong>
+                                        <p
+                                            style="font-size: 0.85rem; line-height: 1.6; margin-bottom: 0; color: var(--text-muted);">
+                                            Moved bulk campaign ingestion to Celery background workers to avoid
+                                            blocking
+                                            request paths.</p>
+                                    </div>
+                                    <div>
+                                        <strong
+                                            style="color: var(--text-main); font-size: 0.95rem; display: block; margin-bottom: 0.3rem;">Call
+                                            control</strong>
+                                        <p
+                                            style="font-size: 0.85rem; line-height: 1.6; margin-bottom: 0; color: var(--text-muted);">
+                                            Added tool-driven call control such as hang-up handling through session
+                                            configuration updates.</p>
+                                    </div>
+                                </div>
+                            </div> -->
                 </div>
-
-                <div class="additional-work-section">
-                    <h4 class="additional-work-title">Additional Product Work</h4>
-                    <div class="additional-work-grid">
-                        <div>
-                            <strong class="additional-work-item-title">Loan Management System</strong>
-                            <p class="additional-work-item-desc">Built scalable authentication and role-based access control for multi-role access management. Contributed AWS S3 document handling and audit logging to improve traceability and operational reliability.</p>
-                        </div>
-                        <div>
-                            <strong class="additional-work-item-title">School Management System</strong>
-                            <p class="additional-work-item-desc">Worked on AWS S3 document storage, global session handling, export functionality, and audit history tracking for operational workflows.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="tags work-tags">
-                    <span class="tag">Python</span>
-                    <span class="tag">FastAPI</span>
-                    <span class="tag">WebSockets</span>
-                    <span class="tag">Redis</span>
-                    <span class="tag">Celery</span>
-                    <span class="tag">Twilio SIP</span>
-                    <span class="tag">OpenAI</span>
-                    <span class="tag">ElevenLabs</span>
-                </div>
+                </details>
             </div>
 
-            <!-- Previous Company -->
-            <div class="card work-card">
-                <div class="work-header-row-small">
-                    <div>
-                        <h3 class="work-title-small">Software Developer Intern</h3>
-                        <p class="subtitle work-company-small">HELIOS TECH LABS</p>
-                    </div>
-                    <div class="work-date-muted">Jan 2025 &mdash; Jun 2025</div>
-                </div>
-                
-                <p class="work-summary">
-               Worked on business workflow automation and reporting systems for clients across UAE, India, and the USA. Contributed to backend development, operational tooling, and financial reporting workflows.                </p>
-
-                <div class="work-section-block-small">
-                    <h4 class="work-subsection-title-small">Key Contributions</h4>
-                    <ul class="work-list-compact">
-                        <li class="work-list-item"><span class="work-list-bullet">▹</span> Built a fixed asset register for asset tracking, depreciation scheduling, and financial reporting.</li>
-                        <li class="work-list-item"><span class="work-list-bullet">▹</span> Developed centralized reporting dashboards that aggregated data across multiple Zoho Books organizations.</li>
-                        <li class="work-list-item"><span class="work-list-bullet">▹</span> Delivered client-specific workflow solutions involving CRM integrations, reporting automation, and business process customization.</li>
+            <div class="work-details-grid" style="grid-template-columns: 1fr; gap: 2.5rem;">
+                <!-- Selected engineering work -->
+                <div>
+                    <h4 class="work-column-title">Engineering Ownership</h4>
+                    <ul class="work-list">
+                        <li class="work-list-item"><span class="work-list-bullet">▹</span> The real-time voice
+                            pipeline. Twilio media streams feed my orchestrator, which streams audio over persistent
+                            WebSockets to OpenAI's realtime model
+                            and back through ElevenLabs TTS, cutting end-to-end latency by 70%.</li>
+                        <li class="work-list-item"><span class="work-list-bullet">▹</span> A configurable CRM
+                            engine. One OAuth 2.0-based engine connects any standard CRM through configuration, not
+                            new code.
+                            HubSpot, Zoho, and Salesforce were the first three.</li>
+                        <li class="work-list-item"><span class="work-list-bullet">▹</span>Reliability for the AI.
+                            RAG to ground answers, safeguards against hallucination, and a fallback model that takes
+                            over when transcription accuracy drops.</li>
+                        <li class="work-list-item"><span class="work-list-bullet">▹</span>Agents that act. MCP tools
+                            (HubSpot) let the agent update CRM records, and session-level tools
+                            handle call control like hang-up.</li>
+                        <li class="work-list-item"><span class="work-list-bullet">▹</span>Campaigns at scale. Celery
+                            workers handle bulk ingestion and scheduled runs, and Redis holds session state, so
+                            outbound campaigns never
+                            block live calls.</li>
                     </ul>
                 </div>
 
-                <div class="tags work-tags-bordered">
-                    <span class="tag tag-small">Python</span>
-                    <span class="tag tag-small">Django</span>
-                    <span class="tag tag-small">Zoho Suite</span>
-                    <span class="tag tag-small">Deluge Script</span>
+            </div>
+
+            <div class="additional-work-section">
+                <h4 class="additional-work-title">Additional Product Work</h4>
+                <div class="additional-work-grid">
+                    <div>
+                        <strong class="additional-work-item-title">Loan Management System</strong>
+                        <p class="additional-work-item-desc">Role-based access across user types, audit trails for
+                            compliance, and an S3 document workflow that cut processing time by 40%.</p>
+                    </div>
+                    <div>
+                        <strong class="additional-work-item-title">School Management System</strong>
+                        <p class="additional-work-item-desc">Contributed S3 document storage, global session
+                            handling, exports, and audit history across academic and administrative workflows.
+                        </p>
+                    </div>
+                    <div>
+                        <strong class="additional-work-item-title">Appointment Management System</strong>
+                        <p class="additional-work-item-desc">Slot allocation and real-time status tracking, tuned
+                            for concurrent bookings so two users can't take the same slot.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tags work-tags">
+                <span class="tag">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">WebSockets</span>
+                <span class="tag">Redis</span>
+                <span class="tag">Celery</span>
+                <span class="tag">Twilio SIP</span>
+                <span class="tag">OpenAI</span>
+                <span class="tag">ElevenLabs</span>
+            </div>
+        </div>
+
+        <!-- Previous Company -->
+        <div class="work-card">
+            <div class="work-header-row-small">
+                <div>
+                    <h3 class="work-title-small">Software Developer Intern</h3>
+                    <p class="subtitle work-company-small">HELIOS TECH LABS</p>
+                </div>
+                <div class="work-date accent-text">Jan 2025 &mdash; Jun 2025</div>
+            </div>
+            <p class="work-product-desc accent-text" style="margin-bottom: 1.5rem;">
+                Financial automation for clients in the UAE, India, and the USA
+            </p>
+            <p class="work-summary">
+                Backend and reporting work on business workflows for international clients.
+            </p>
+
+            <div class="work-section-block-small">
+                <h4 class="work-subsection-title-small">Key Contributions</h4>
+                <ul class="work-list-compact">
+                    <li class="work-list-item"><span class="work-list-bullet">▹</span> Built a fixed asset
+                        register
+                        for asset tracking, depreciation scheduling, and financial reporting.</li>
+                    <li class="work-list-item"><span class="work-list-bullet">▹</span> Developed centralized
+                        reporting dashboards that aggregated data across multiple Zoho Books organizations.</li>
+                    <li class="work-list-item"><span class="work-list-bullet">▹</span> Delivered client-specific
+                        workflow solutions involving CRM integrations, reporting automation, and business
+                        process
+                        customization.</li>
+                </ul>
+            </div>
+
+            <div class="tags work-tags-bordered">
+                <span class="tag tag-small">Python</span>
+                <span class="tag tag-small">Django</span>
+                <span class="tag tag-small">Zoho Suite</span>
+                <span class="tag tag-small">Deluge Script</span>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Engineering Section -->
+    <section id="engineering">
+        <h2>Engineering</h2>
+
+        <div class="eng-intro">
+            <h3 class="eng-headline">Engineering reliable backends. Building intelligent applications.</h3>
+            <p class="eng-lead">
+                I work across backend engineering and AI integration, building systems that handle real-time
+                communication, complex business workflows, and context-aware AI interactions.
+            </p>
+            <p class="eng-lead">
+                My engineering work focuses on designing APIs, orchestrating distributed workflows, integrating external
+                services, and making AI capabilities useful in production applications.
+            </p>
+        </div>
+
+        <div class="eng-grid">
+            <!-- 01 -->
+            <article class="eng-card">
+                <div class="eng-card-head">
+                    <span class="eng-num">01.</span>
+                    <div>
+                        <h3 class="eng-title">Real-time Voice AI Architecture</h3>
+                        <p class="eng-sub">VoiceQuik &middot; Real-time conversational AI platform</p>
+                    </div>
+                </div>
+                <p class="eng-desc">Building a real-time communication pipeline that connects users, telephony
+                    providers, backend orchestration, and AI services.</p>
+
+                <div class="eng-block">
+                    <h4 class="eng-block-title">The engineering challenge</h4>
+                    <p>Voice conversations require continuous, low-latency communication. The backend needs to manage
+                        audio streams, maintain session context, coordinate AI responses, and handle interruptions
+                        without breaking the conversation.</p>
+                </div>
+
+                <div class="eng-block">
+                    <h4 class="eng-block-title">How I built it</h4>
+                    <ul class="eng-list">
+                        <li><strong>WebSocket communication:</strong> Implemented persistent WebSocket connections
+                            between the client and backend, and between the backend and OpenAI Realtime.</li>
+                        <li><strong>Voice orchestration:</strong> Connected telephony media streams through the backend
+                            orchestration layer to manage audio input and AI responses.</li>
+                        <li><strong>Speech generation:</strong> Integrated ElevenLabs TTS to convert generated responses
+                            into audio for delivery through telephony providers.</li>
+                        <li><strong>Telephony integrations:</strong> Worked with Twilio and Tata Tele to support inbound
+                            and outbound voice workflows.</li>
+                        <li><strong>Session management:</strong> Managed conversation state and interruption handling to
+                            maintain a coherent real-time interaction.</li>
+                    </ul>
+                </div>
+
+                <div class="eng-meta">
+                    <div class="eng-flow"><strong>Architecture flow:</strong> Client / Caller &rarr; Telephony or Web
+                        Client &rarr; Backend Orchestrator &rarr; OpenAI &rarr; ElevenLabs TTS &rarr; Audio Response
+                    </div>
+                    <div class="eng-tech">Python &middot; FastAPI &middot; WebSockets &middot; Twilio &middot; Tata Tele
+                        &middot; OpenAI &middot; ElevenLabs</div>
+                </div>
+            </article>
+
+            <!-- 02 -->
+            <article class="eng-card">
+                <div class="eng-card-head">
+                    <span class="eng-num">02.</span>
+                    <div>
+                        <h3 class="eng-title">Cutting voice latency by 70%</h3>
+                        <p class="eng-sub">VoiceQuik &middot; Real-time performance &middot; Backend Real-time</p>
+                    </div>
+                </div>
+
+                <div class="eng-block">
+                    <h4 class="eng-block-title">The challenge</h4>
+                    <p>In a phone conversation, silence feels like failure. Every stage (transcription, model response,
+                        speech synthesis, delivery) added delay, and waiting for each one to finish before starting the
+                        next made the agent feel slow.</p>
+                </div>
+
+                <div class="eng-block">
+                    <h4 class="eng-block-title">How I fixed it</h4>
+                    <ul class="eng-list">
+                        <li><strong>Streamed audio end to end:</strong> Stopped waiting for a full response before
+                            sending audio to ElevenLabs or back to the caller. Audio now flows in chunks as it's
+                            generated.</li>
+                        <li><strong>Moved blocking work off the response path:</strong> Found tasks that were delaying
+                            replies and handled them asynchronously, so the caller no longer waits on work they don't
+                            need.</li>
+                        <li><strong>Switched to a low-latency model:</strong> Chose a faster model for the live
+                            conversation path to shorten the time to first response.</li>
+                    </ul>
+                </div>
+
+                <div class="eng-result"><strong>Result:</strong> 70% lower end-to-end telephony latency.</div>
+
+                <div class="eng-meta">
+                    <div class="eng-flow"><strong>Flow:</strong> Caller audio &rarr; streamed to model &rarr; streamed
+                        to TTS &rarr; streamed back to caller</div>
+                    <div class="eng-tech">Python &middot; FastAPI &middot; WebSockets &middot; asyncio &middot; OpenAI
+                        Realtime &middot; ElevenLabs</div>
+                </div>
+            </article>
+
+            <!-- 03 -->
+            <article class="eng-card">
+                <div class="eng-card-head">
+                    <span class="eng-num">03.</span>
+                    <div>
+                        <h3 class="eng-title">Grounding AI answers in business knowledge</h3>
+                        <p class="eng-sub">VoiceQuik &middot; RAG and hallucination control &middot; AI Engineering</p>
+                    </div>
+                </div>
+
+                <div class="eng-block">
+                    <h4 class="eng-block-title">The challenge</h4>
+                    <p>A voice agent that answers confidently but wrongly damages the client's business. Agents needed
+                        to answer from each business's own information, keep data separated across businesses, agents,
+                        and users, and avoid inventing answers when the information wasn't there.</p>
+                </div>
+
+                <div class="eng-block">
+                    <h4 class="eng-block-title">How I built it</h4>
+                    <ul class="eng-list">
+                        <li><strong>Document processing:</strong> Split uploaded documents and text into manageable
+                            chunks.</li>
+                        <li><strong>Embeddings:</strong> Generated vectors with Hugging Face Sentence Transformers.</li>
+                        <li><strong>Vector storage:</strong> Stored embeddings and metadata in ChromaDB.</li>
+                        <li><strong>Scoped retrieval:</strong> Filtered by business, agent, and user identifiers, so
+                            each agent only sees its own knowledge base.</li>
+                        <li><strong>Grounded generation:</strong> Passed the top-k retrieved chunks to the LLM as
+                            context, with a structured prompt that constrains how the model uses that context.</li>
+                    </ul>
+                </div>
+
+                <div class="eng-result"><strong>Result:</strong> Answers are grounded in each business's own data, and
+                    structured prompting plus retrieval keeps the agent from guessing.</div>
+
+                <div class="eng-meta">
+                    <div class="eng-flow"><strong>Pipeline:</strong> Documents &rarr; Chunking &rarr; Embeddings &rarr;
+                        ChromaDB &rarr; Filtered retrieval &rarr; Structured prompt &rarr; LLM response</div>
+                    <div class="eng-tech">Python &middot; Sentence Transformers &middot; ChromaDB &middot; OpenAI
+                        &middot; Prompt Engineering</div>
+                </div>
+            </article>
+
+            <!-- 04 -->
+            <article class="eng-card">
+                <div class="eng-card-head">
+                    <span class="eng-num">04.</span>
+                    <div>
+                        <h3 class="eng-title">Confidence-scored transcription with a fallback</h3>
+                        <p class="eng-sub">VoiceQuik &middot; Reliability and accuracy &middot; AI Engineering Backend
+                        </p>
+                    </div>
+                </div>
+
+                <div class="eng-block">
+                    <h4 class="eng-block-title">The challenge</h4>
+                    <p>Everything the agent says depends on what it heard. A mis-transcribed name, number, or request
+                        leads to a wrong answer, but re-checking every utterance with a second model would add cost and
+                        delay to every call.</p>
+                </div>
+
+                <div class="eng-block">
+                    <h4 class="eng-block-title">How I built it</h4>
+                    <ul class="eng-list">
+                        <li><strong>Per-word confidence:</strong> Read the log-probabilities returned with each
+                            transcription and converted them into per-word confidence values.</li>
+                        <li><strong>Weighted scoring:</strong> Combined them into a single utterance score with a
+                            weighted average instead of a simple mean, since not every word matters equally.</li>
+                        <li><strong>Threshold-based fallback:</strong> When the score drops below 80, the system
+                            re-transcribes using a Whisper fallback model. Confident transcripts skip it.</li>
+                        <li><strong>Audio buffering:</strong> Kept the incoming audio in a buffer inside the session
+                            class, so the fallback model always has the original audio to work from.</li>
+                    </ul>
+                </div>
+
+                <div class="eng-result"><strong>Result:</strong> Uncertain transcripts get a second opinion, and
+                    confident ones don't, so accuracy improves where it's needed without adding cost or delay to every
+                    utterance.</div>
+
+                <div class="eng-meta">
+                    <div class="eng-tech">Python &middot; OpenAI transcription &middot; Whisper &middot; logprobs
+                        &middot; WebSockets</div>
+                </div>
+            </article>
+
+            <!-- 05 -->
+            <article class="eng-card">
+                <div class="eng-card-head">
+                    <span class="eng-num">05.</span>
+                    <div>
+                        <h3 class="eng-title">Multi-tenant SaaS &amp; Integration Architecture</h3>
+                        <p class="eng-sub">VoiceQuik &middot; Extensible backend and CRM integrations</p>
+                    </div>
+                </div>
+                <p class="eng-desc">Working on a multi-tenant backend where businesses can configure AI agents, connect
+                    external services, and automate customer-facing workflows.</p>
+
+                <div class="eng-block">
+                    <h4 class="eng-block-title">The engineering challenge</h4>
+                    <p>Different businesses need separate configurations, data, agent behaviour, and CRM integrations.
+                        Integrations also need to be extensible without creating an entirely new implementation for
+                        every supported CRM.</p>
+                </div>
+
+                <div class="eng-block">
+                    <h4 class="eng-block-title">How I built it</h4>
+                    <ul class="eng-list">
+                        <li><strong>Tenant-aware backend:</strong> Worked on business-specific agent configurations and
+                            data isolation across the SaaS platform.</li>
+                        <li><strong>CRM integration engine:</strong> Implemented a configuration-driven integration
+                            approach using OAuth 2.0 to connect external CRM services.</li>
+                        <li><strong>Tool calling:</strong> Integrated MCP-based tools to allow agents to perform actions
+                            such as retrieving and updating CRM records.</li>
+                        <li><strong>API integrations:</strong> Connected external services and handled their
+                            communication through backend workflows.</li>
+                    </ul>
+                </div>
+
+                <div class="eng-result"><strong>Result:</strong> Any standard CRM connected in ~30 minutes (was
+                    2&ndash;3 days of custom code each).</div>
+
+                <div class="eng-meta">
+                    <div class="eng-tech">Python &middot; FastAPI &middot; PostgreSQL &middot; REST APIs &middot; OAuth
+                        2.0 &middot; MCP</div>
+                </div>
+            </article>
+
+            <!-- 06 -->
+            <article class="eng-card">
+                <div class="eng-card-head">
+                    <span class="eng-num">06.</span>
+                    <div>
+                        <h3 class="eng-title">Asynchronous Processing &amp; Campaign Execution</h3>
+                        <p class="eng-sub">VoiceQuik &middot; Background task orchestration</p>
+                    </div>
+                </div>
+                <p class="eng-desc">Separating long-running campaign operations from real-time communication workflows.
+                </p>
+
+                <div class="eng-block">
+                    <h4 class="eng-block-title">The engineering challenge</h4>
+                    <p>Bulk campaign uploads, ingestion, and scheduled execution can involve substantial processing.
+                        Running these operations inside synchronous API requests can delay responses and interfere with
+                        other application workflows.</p>
+                </div>
+
+                <div class="eng-block">
+                    <h4 class="eng-block-title">How I built it</h4>
+                    <ul class="eng-list">
+                        <li><strong>Task processing:</strong> Used Celery workers to handle campaign ingestion and
+                            execution in the background.</li>
+                        <li><strong>Message brokering:</strong> Used Redis as the Celery message broker to distribute
+                            background tasks.</li>
+                        <li><strong>Scheduled execution:</strong> Implemented asynchronous workflows for scheduled
+                            campaign runs.</li>
+                        <li><strong>Real-time separation:</strong> Kept campaign processing separate from live call
+                            handling so background workloads did not need to run inside active communication requests.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="eng-meta">
+                    <div class="eng-tech">Python &middot; Celery &middot; Redis &middot; FastAPI</div>
+                </div>
+            </article>
+        </div>
+
+        <div class="eng-focus">
+            <span class="eng-focus-label">Engineering focus</span>
+            <div class="eng-focus-chips">
+                <span class="eng-focus-chip">Backend Architecture</span>
+                <span class="eng-focus-chip">Real-time Systems</span>
+                <span class="eng-focus-chip">Latency Optimization</span>
+                <span class="eng-focus-chip">API Design</span>
+                <span class="eng-focus-chip">Multi-tenant SaaS</span>
+                <span class="eng-focus-chip">RAG Pipelines</span>
+                <span class="eng-focus-chip">LLM Integration</span>
+                <span class="eng-focus-chip">MCP Tool Calling</span>
+                <span class="eng-focus-chip">Reliability and Fallbacks</span>
+                <span class="eng-focus-chip">Distributed Task Processing</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-board" id="skills-board">
+            <svg class="skills-connectors" id="skills-connectors" aria-hidden="true">
+                <defs>
+                    <marker id="sk-arrow" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5"
+                        orient="auto-start-reverse">
+                        <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="rgba(183, 243, 107, 0.55)" />
+                    </marker>
+                </defs>
+            </svg>
+
+            <div class="skills-col skills-col-left">
+                <div class="skill-group" data-group="backend">
+                    <span class="skill-group-label label-backend">BACKEND</span>
+                    <div class="skill-chips">
+                        <span class="skill-chip"><img src="https://cdn.simpleicons.org/fastapi/009688" alt=""
+                                class="skill-logo">FastAPI</span>
+                        <span class="skill-chip"><img src="https://cdn.simpleicons.org/django/44B78B" alt=""
+                                class="skill-logo">Django</span>
+                        <span class="skill-chip"><img src="https://cdn.simpleicons.org/django/A1A1AA" alt=""
+                                class="skill-logo">DRF</span>
+                        <span class="skill-chip"><img src="https://cdn.simpleicons.org/celery/B7F36B" alt=""
+                                class="skill-logo">Celery</span>
+                        <span class="skill-chip"><svg class="skill-line-icon" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <path d="M4 12h16M14 6l6 6-6 6M10 6l-6 6 6 6" />
+                            </svg>WebSockets</span>
+                    </div>
+                </div>
+
+                <div class="skill-group" data-group="data">
+                    <span class="skill-group-label label-data">DATA</span>
+                    <div class="skill-chips">
+                        <span class="skill-chip"><img src="https://cdn.simpleicons.org/postgresql/4169E1" alt=""
+                                class="skill-logo">PostgreSQL</span>
+                        <span class="skill-chip"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt=""
+                                class="skill-logo">MySQL</span>
+                        <span class="skill-chip"><img src="https://cdn.simpleicons.org/redis/FF4438" alt=""
+                                class="skill-logo">Redis</span>
+                        <span class="skill-chip"><svg class="skill-line-icon" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                                <path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5" />
+                            </svg>ChromaDB</span>
+                    </div>
+                </div>
+
+                <div class="skill-group" data-group="languages">
+                    <span class="skill-group-label label-languages">LANGUAGES</span>
+                    <div class="skill-chips">
+                        <span class="skill-chip"><svg class="skill-line-icon" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                                <path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5" />
+                                <path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3" />
+                            </svg>SQL</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-col skills-col-center">
+                <div class="python-center-card" id="python-center-card">
+                    <img src="https://cdn.simpleicons.org/python/B7F36B" alt="Python" class="python-center-logo">
+                    <h3 class="python-center-title">Python</h3>
+                    <span class="python-center-sub">CORE LANGUAGE</span>
+                    <div class="python-center-pills">
+                        <span>API</span>
+                        <span>REALTIME</span>
+                        <span>AI</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-col skills-col-right">
+                <div class="skill-group" data-group="ai">
+                    <span class="skill-group-label label-ai">AI / LLM</span>
+                    <div class="skill-chips">
+                        <span class="skill-chip"><img src="public/logos/openai.svg" alt="" class="skill-logo">OpenAI</span>
+                        <span class="skill-chip"><img src="https://cdn.simpleicons.org/langchain/4ADE80" alt=""
+                                class="skill-logo">LangChain</span>
+                        <span class="skill-chip"><img src="https://cdn.simpleicons.org/huggingface/FFD21E" alt=""
+                                class="skill-logo">Hugging Face</span>
+                        <span class="skill-chip"><svg class="skill-line-icon" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                                <polyline points="2 17 12 22 22 17" />
+                                <polyline points="2 12 12 17 22 12" />
+                            </svg>RAG</span>
+                        <span class="skill-chip"><svg class="skill-line-icon" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <polyline points="16 18 22 12 16 6" />
+                                <polyline points="8 6 2 12 8 18" />
+                            </svg>MCP</span>
+                    </div>
+                </div>
+
+                <div class="skill-group" data-group="cloud">
+                    <span class="skill-group-label label-cloud">CLOUD &amp; TOOLS</span>
+                    <div class="skill-chips">
+                        <span class="skill-chip"><img src="public/logos/aws.svg" alt="" class="skill-logo">AWS</span>
+                        <span class="skill-chip"><img src="https://cdn.simpleicons.org/linux/FCC624" alt=""
+                                class="skill-logo">Linux</span>
+                        <span class="skill-chip"><img src="https://cdn.simpleicons.org/nginx/009639" alt=""
+                                class="skill-logo">Nginx</span>
+                        <span class="skill-chip"><img src="https://cdn.simpleicons.org/git/F05032" alt=""
+                                class="skill-logo">Git</span>
+                    </div>
+                </div>
+
+                <div class="skill-group" data-group="concepts">
+                    <span class="skill-group-label label-concepts">CONCEPTS</span>
+                    <div class="skill-chips">
+                        <span class="skill-chip"><svg class="skill-line-icon" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                                <polyline points="2 17 12 22 22 17" />
+                            </svg>Multi-tenant</span>
+                        <span class="skill-chip"><svg class="skill-line-icon" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <rect x="3" y="11" width="18" height="11" rx="2" />
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                            </svg>RBAC</span>
+                        <span class="skill-chip"><svg class="skill-line-icon" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M12 8v4l3 3" />
+                            </svg>OAuth 2.0</span>
+                        <span class="skill-chip"><svg class="skill-line-icon" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                            </svg>Async</span>
+                        <span class="skill-chip"><svg class="skill-line-icon" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                            </svg>Event Driven</span>
+                        <span class="skill-chip"><svg class="skill-line-icon" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.8">
+                                <path d="M12 2l7 4v6c0 5-3.5 9.5-7 10-3.5-.5-7-5-7-10V6l7-4z" />
+                            </svg>JWT</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -256,183 +856,361 @@
 
     <!-- Projects Section -->
     <section id="projects">
-        <h2>Projects</h2>
-        <div class="work-container">
-            <!-- Orbit Project -->
-            <div class="card work-card">
-                <div class="work-header-row">
-                    <div>
+        <h2>Personal Projects</h2>
+        <div class="projects-stack">
+            <!-- Orbit Project (Featured) -->
+            <article class="project-card project-card-featured">
+                <div class="project-header">
+                    <div class="project-title-row">
                         <h3 class="work-title">Orbit</h3>
-                        <p class="subtitle work-company" style="color: var(--accent);">In Progress</p>
+                        <span class="project-badge">In progress</span>
                     </div>
-                    <div class="work-date-muted">
-                        <a href="https://github.com/Aarti-Sharma05/orbit" target="_blank" style="color: var(--accent); text-decoration: none;">[View Repo]</a>
-                    </div>
+                    <a href="https://github.com/Aarti-Sharma05/orbit" target="_blank" rel="noopener noreferrer"
+                        class="project-repo-link">View Repo &nearr;</a>
                 </div>
-                
-                <p class="work-product-desc" style="margin-bottom: 2rem;">
-                    Orbit is a backend-first project management platform inspired by a problem I observed in small teams — bugs, ownership, and progress often being tracked through spreadsheets, screenshots, and fragmented communication. Rather than treating work as simple tasks, Orbit focuses on structured ownership, workflow state, activity history, and organization-level separation.
+
+                <p class="project-tagline">Backend-first project management for teams that outgrew spreadsheets.</p>
+                <p class="project-desc">
+                    Small teams often track bugs, ownership, and progress across spreadsheets, screenshots, and chat
+                    threads, so nobody knows who owns what or how something got to its current state. Orbit treats work
+                    as more than a task list: every item has an owner, a workflow state, and a full activity history,
+                    and every organization's data is separated from every other's.
                 </p>
 
-                <div class="work-details-grid">
+                <div class="project-columns">
                     <div>
-                        <h4 class="work-column-title">Current Work</h4>
+                        <h4 class="work-column-title">Design decisions</h4>
                         <ul class="work-list">
-                            <li class="work-list-item"><span class="work-list-bullet">▹</span> Implemented authentication and access flows.</li>
-                            <li class="work-list-item"><span class="work-list-bullet">▹</span> Designing multi-tenant architecture for organization-level separation.</li>
-                            <li class="work-list-item"><span class="work-list-bullet">▹</span> Modeling backend entities around work ownership, workflow state, and activity tracking.</li>
+                            <li class="work-list-item"><span
+                                    class="work-list-bullet">&#9657;</span><span><strong>Traceable state
+                                        transitions:</strong> work moves through defined states, and every change is
+                                    recorded, so you can always see who changed what and when.</span></li>
+                            <li class="work-list-item"><span class="work-list-bullet">&#9657;</span><span><strong>Clear
+                                        ownership boundaries:</strong> each piece of work has one accountable owner,
+                                    with role-based permissions controlling who can do what.</span></li>
+                            <li class="work-list-item"><span
+                                    class="work-list-bullet">&#9657;</span><span><strong>Organization-level
+                                        isolation:</strong> multi-tenant from the start, with an organization ID on
+                                    every record and scoped queries so one team's data can never leak into
+                                    another's.</span></li>
                         </ul>
                     </div>
-                    <div>
-                        <h4 class="work-column-title">Focus</h4>
-                        <ul class="work-list">
-                            <li class="work-list-item"><span class="work-list-bullet">▹</span> Traceable state transitions.</li>
-                            <li class="work-list-item"><span class="work-list-bullet">▹</span> Ownership boundaries.</li>
-                            <li class="work-list-item"><span class="work-list-bullet">▹</span> Scalable workflow structure.</li>
-                        </ul>
-                    </div>
-                </div>
 
-                <div class="tags work-tags-bordered">
-                    <span class="tag tag-small">Python</span>
-                    <span class="tag tag-small">FastAPI</span>
-                    <span class="tag tag-small">PostgreSQL</span>
-                </div>
-            </div>
-
-            <!-- Blog Application Project -->
-            <div class="card work-card">
-                <div class="work-header-row">
                     <div>
-                        <h3 class="work-title">Blog Application</h3>
+                        <h4 class="work-column-title">Progress</h4>
+                        <div class="orbit-progress-header">
+                            <!-- <span class="orbit-progress-label">1 of 5 complete</span>
+                            <div class="orbit-progress-bar" aria-hidden="true">
+                                <div class="orbit-progress-fill" style="width: 20%;"></div>
+                            </div> -->
+                            <div class="orbit-progress-groups">
+                                <div class="orbit-group">
+                                    <span class="orbit-group-label orbit-group-built">BUILT</span>
+                                    <ul class="orbit-group-list">
+                                        <li>
+                                            <span class="orbit-step-tile orbit-tile-done">
+                                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="12" cy="12" r="9" />
+                                                    <path d="m9 12 2 2 4-4" />
+                                                </svg>
+                                            </span>
+                                            <span>Registration and login</span>
+                                        </li>
+                                        <li>
+                                            <span class="orbit-step-tile orbit-tile-done">
+                                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="12" cy="12" r="9" />
+                                                    <path d="m9 12 2 2 4-4" />
+                                                </svg>
+                                            </span>
+                                            <span>JWT access and refresh tokens</span>
+                                        </li>
+                                        <li>
+                                            <span class="orbit-step-tile orbit-tile-done">
+                                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="12" cy="12" r="9" />
+                                                    <path d="m9 12 2 2 4-4" />
+                                                </svg>
+                                            </span>
+                                            <span>Role-based access control</span>
+                                        </li>
+                                        <li>
+                                            <span class="orbit-step-tile orbit-tile-done">
+                                                <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+                                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                                    stroke-linejoin="round">
+                                                    <circle cx="12" cy="12" r="9" />
+                                                    <path d="m9 12 2 2 4-4" />
+                                                </svg>
+                                            </span>
+                                            <span>Project structure and database setup</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                    <div class="orbit-group">
+                                        <span class="orbit-group-label orbit-group-now"><i class="orbit-pulse-dot"
+                                                aria-hidden="true"></i>BUILDING NOW</span>
+                                        <ul class="orbit-group-list">
+                                            <li>
+                                                <span class="orbit-step-tile orbit-tile-now">
+                                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+                                                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                                        stroke-linejoin="round">
+                                                        <path
+                                                            d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z" />
+                                                        <path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65" />
+                                                        <path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65" />
+                                                    </svg>
+                                                </span>
+                                                <span>Multi-tenant architecture for organization isolation</span>
+                                            </li>
+                                            <li>
+                                                <span class="orbit-step-tile orbit-tile-now">
+                                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+                                                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                                        stroke-linejoin="round">
+                                                        <ellipse cx="12" cy="5" rx="9" ry="3" />
+                                                        <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                                                        <path d="M3 12a9 3 0 0 0 18 0" />
+                                                    </svg>
+                                                </span>
+                                                <span>Data model for ownership, workflow state, and activity
+                                                    history</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="orbit-group">
+                                        <span class="orbit-group-label orbit-group-roadmap">ROADMAP</span>
+                                        <ul class="orbit-group-list orbit-group-list-muted">
+                                            <li>
+                                                <span class="orbit-step-tile orbit-tile-roadmap">
+                                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+                                                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                                        stroke-linejoin="round">
+                                                        <line x1="6" x2="6" y1="3" y2="15" />
+                                                        <circle cx="18" cy="6" r="3" />
+                                                        <circle cx="6" cy="18" r="3" />
+                                                        <path d="M18 9a9 9 0 0 1-9 9" />
+                                                    </svg>
+                                                </span>
+                                                <span>Workflow engine and activity timeline API</span>
+                                            </li>
+                                            <li>
+                                                <span class="orbit-step-tile orbit-tile-roadmap">
+                                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none"
+                                                        stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                                                        stroke-linejoin="round">
+                                                        <path
+                                                            d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" />
+                                                        <path
+                                                            d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" />
+                                                        <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+                                                        <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+                                                    </svg>
+                                                </span>
+                                                <span>Deployment and API documentation</span>
+                                            </li>
+                                        </ul>
+                                    </div>
+                            </div>
+                        </div>
                     </div>
-                    <div class="work-date-muted">
-                        <a href="https://github.com/Aarti-Sharma05/First_project" target="_blank" style="color: var(--accent); text-decoration: none;">[View Project]</a>
+
+                    <div class="project-footer">
+                        <div class="tags">
+                            <span class="tag tag-small">Python</span>
+                            <span class="tag tag-small">FastAPI</span>
+                            <span class="tag tag-small">PostgreSQL</span>
+                            <span class="tag tag-small">SQLAlchemy</span>
+                            <span class="tag tag-small">Redis</span>
+                            <span class="tag tag-small">JWT</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Aarti-Sharma05/orbit" target="_blank"
+                                rel="noopener noreferrer">Repo</a>
+                        </div>
                     </div>
+            </article>
+
+            <!-- Blog Application (Compact Card) -->
+            <article class="project-card project-card-compact">
+                <div class="project-header">
+                    <h3 class="work-title-small">Blog Application</h3>
+                    <a href="https://github.com/Aarti-Sharma05/First_project" target="_blank" rel="noopener noreferrer"
+                        class="project-repo-link">View Project &nearr;</a>
                 </div>
-                
-                <p class="work-product-desc">
-                    A full-featured blogging platform built to handle secure user authentication, complete CRUD operations for post management, and interactive user profiles with a built-in engagement system. The frontend was designed to be fully responsive, focusing on a clean UI and smooth dynamic interactions.
+                <p class="project-desc">
+                    A full-stack blogging platform built with Django, my first end-to-end project. It covers secure
+                    authentication, post creation and editing, user profiles, and likes, with a responsive Bootstrap
+                    interface.
                 </p>
-
-                <div class="tags work-tags-bordered" style="margin-top: 2rem;">
+                <div class="tags">
                     <span class="tag tag-small">Django</span>
                     <span class="tag tag-small">Python</span>
                     <span class="tag tag-small">JavaScript</span>
-                    <span class="tag tag-small">SQLite 3</span>
-                    <span class="tag tag-small">HTML5</span>
-                    <span class="tag tag-small">CSS3</span>
+                    <span class="tag tag-small">SQLite</span>
                     <span class="tag tag-small">Bootstrap</span>
                 </div>
-            </div>
+            </article>
         </div>
+    </section>
     </section>
 
     <!-- About Section -->
     <section id="about">
-        <h2>About Me</h2>
-        <div class="work-container">
-            <div style="margin-bottom: 3rem;">
-                <p style="font-size: 1rem; line-height: 1.7; color: var(--text-muted); margin-bottom: 1.5rem;">
-                    I enjoy building backend systems that need to behave reliably in real production environments.
-                </p>
-                <p style="font-size: 1rem; line-height: 1.7; color: var(--text-muted); margin-bottom: 1.5rem;">
-                    My work has shaped the way I think about backend engineering — not only writing APIs, but understanding how services communicate, where latency appears, how failures propagate, and how systems remain maintainable as they grow.
-                </p>
-                <p style="font-size: 1rem; line-height: 1.7; color: var(--text-muted); margin-bottom: 0;">
-                    I’m especially interested in real-time systems, backend architecture, asynchronous workflows, and designing software around clear ownership, state, and operational reliability.
-                </p>
+        <h2>About</h2>
+        <div class="about-split">
+            <div class="about-copy">
+                <h3 class="about-heading">Building reliable systems from first principles.</h3>
+                <p>I'm a backend-focused software engineer who enjoys designing clean APIs, real-time pipelines, and
+                    multi-tenant architectures that hold up under production traffic.</p>
+                <p>Alongside core backend work, I build practical AI systems—connecting LLMs, retrieval pipelines, and
+                    tool calling into deterministic workflows.</p>
+                <p>I care more about understanding how data, state, and failure modes behave than chasing the newest
+                    framework.</p>
+                <p>Let's talk about backend systems and real-time AI.</p>
+
+                <div class="about-principles">
+                    <span class="about-chip">Concepts over tools</span>
+                    <span class="about-chip">Design for failure</span>
+                    <span class="about-chip">Keep state explicit</span>
+                </div>
+
+                <a href="#contact" class="btn about-cta">Get in touch &rarr;</a>
             </div>
 
-            <div>
-                <h3 style="font-size: 1.25rem; margin-bottom: 1.5rem; color: var(--text-main);">Technical Skills</h3>
-                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem;">
-                    
-                    <div class="card" style="padding: 1.5rem;">
-                        <h4 style="font-size: 1rem; margin-bottom: 1rem; color: var(--text-main);">Backend</h4>
-                        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
-                            <span class="tag tag-small">Python</span>
-                            <span class="tag tag-small">FastAPI</span>
-                            <span class="tag tag-small">Django</span>
-                            <span class="tag tag-small">REST APIs</span>
-                            <span class="tag tag-small">WebSockets</span>
-                            <span class="tag tag-small">Webhooks</span>
-                            <span class="tag tag-small">Authentication</span>
-                        </div>
-                    </div>
+            <div class="about-terminal" aria-label="Quick facts about Aarti Sharma">
+                <div class="about-terminal-bar">
+                    <span class="about-terminal-dots" aria-hidden="true">
+                        <i></i><i></i><i></i>
+                    </span>
+                    <span class="about-terminal-title">$ about --facts</span>
+                </div>
+                <div class="about-terminal-body">
+                    <div class="about-fact-row"><span class="about-fact-key">focus</span><span
+                            class="about-fact-val">Backend engineering</span></div>
+                    <div class="about-fact-row"><span class="about-fact-key">also</span><span class="about-fact-val">AI
+                            engineering (LLM integration, RAG)</span></div>
+                    <div class="about-fact-row"><span class="about-fact-key">mindset</span><span
+                            class="about-fact-val">Concepts first, tools second</span></div>
+                    <div class="about-fact-row"><span class="about-fact-key">education</span><span
+                            class="about-fact-val">BSc IT, HNBG University (2021&ndash;2024)</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </section>
 
-                    <div class="card" style="padding: 1.5rem;">
-                        <h4 style="font-size: 1rem; margin-bottom: 1rem; color: var(--text-main);">Data & Async</h4>
-                        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
-                            <span class="tag tag-small">PostgreSQL</span>
-                            <span class="tag tag-small">Redis</span>
-                            <span class="tag tag-small">Celery</span>
-                            <span class="tag tag-small">Background Jobs</span>
-                            <span class="tag tag-small">Caching</span>
-                        </div>
-                    </div>
-                    
-                    <div class="card" style="padding: 1.5rem;">
-                        <h4 style="font-size: 1rem; margin-bottom: 1rem; color: var(--text-main);">Infrastructure & Integrations</h4>
-                        <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
-                            <span class="tag tag-small">AWS S3</span>
-                            <span class="tag tag-small">Linux</span>
-                            <span class="tag tag-small">Nginx</span>
-                            <span class="tag tag-small">OpenAI Realtime</span>
-                            <span class="tag tag-small">Twilio SIP</span>
-                            <span class="tag tag-small">ElevenLabs</span>
-                            <span class="tag tag-small">MCP</span>
-                        </div>
-                    </div>
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <div class="contact-split">
+            <div class="contact-info">
+                <h3 class="contact-headline">Let's build something reliable.</h3>
+                <p class="contact-sub">
+                    If you're hiring for backend or AI-integration work, or just want to talk engineering, I'd love
+                    to hear from you.
+                </p>
 
+                <div class="contact-status">
+                    <span class="hero-status-dot" aria-hidden="true"></span>
+                    <span>Open to software engineering roles &middot; Relocating anywhere in India & UAE</span>
+                </div>
+
+                <div class="contact-links">
+                    <div class="contact-link-row">
+                        <a href="mailto:aartipokhrel05@gmail.com" class="contact-link">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8">
+                                <rect x="2" y="4" width="20" height="16" rx="2" />
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                            </svg>
+                            <span>aartipokhrel05@gmail.com</span>
+                        </a>
+                        <button type="button" class="contact-copy-btn" id="copy-email-btn"
+                            data-email="sharmaarti2004@gmail.com">Copy</button>
+                    </div>
+                    <a href="https://www.linkedin.com/in/aarti-sharma-71983b2a1/" target="_blank"
+                        rel="noopener noreferrer" class="contact-link">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect x="2" y="9" width="4" height="12" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                        <span>LinkedIn &nearr;</span>
+                    </a>
+                    <a href="https://github.com/Aarti-Sharma05" target="_blank" rel="noopener noreferrer"
+                        class="contact-link">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8">
+                            <path
+                                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                            <path d="M9 18c-4.51 2-5-2-7-2" />
+                        </svg>
+                        <span>GitHub &nearr;</span>
+                    </a>
+                    <a href="assets/Aarti_Sharma_Resume_Software_Engineer.pdf" target="_blank" rel="noopener noreferrer"
+                        class="contact-link">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                            <polyline points="7 10 12 15 17 10" />
+                            <line x1="12" y1="15" x2="12" y2="3" />
+                        </svg>
+                        <span>Download Resume &darr;</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="contact-terminal">
+                <div class="about-terminal-bar">
+                    <span class="about-terminal-dots" aria-hidden="true">
+                        <i></i><i></i><i></i>
+                    </span>
+                    <span class="about-terminal-title">aarti@engineer ~ $ send --message</span>
+                </div>
+                <div class="contact-terminal-body">
+                    <form id="portfolio-contact-form" action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="9ad83f1c-b7da-42ab-9d20-324465d946c8">
+                        <input type="hidden" name="subject" value="New Portfolio Contact!">
+                        <div class="contact-field">
+                            <label for="contact-name">name</label>
+                            <input type="text" id="contact-name" name="name" placeholder="Your name" required>
+                        </div>
+                        <div class="contact-field">
+                            <label for="contact-email">email</label>
+                            <input type="email" id="contact-email" name="email" placeholder="you@company.com" required>
+                        </div>
+                        <div class="contact-field">
+                            <label for="contact-message">message</label>
+                            <textarea id="contact-message" name="message"
+                                placeholder="Tell me about the role or project..." required></textarea>
+                        </div>
+                        <button type="submit" id="submit-btn" class="contact-submit-btn">Send message
+                            &nearr;</button>
+                    </form>
+                    <div id="contact-success" class="contact-success" style="display: none;">
+                        &#10003; Message sent. I'll reply soon.
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" style="padding-bottom: 2rem;">
-        <h2>Get In Touch</h2>
-        <p class="contact-desc">
-        If you want to talk about engineering ideas, or something interesting you’re building, feel free to reach out.</p>
-        
-        <div id="contact-success" style="display: none; background: #0a0a0a; border: 1px solid var(--accent); padding: 2.5rem; border-radius: 4px; text-align: center; margin-top: 2rem;">
-            <p style="color: var(--accent); font-family: monospace; font-size: 1.1rem; margin-bottom: 0;">Thanks! Your message has been sent successfully.<br>I'll get back to you soon.</p>
-        </div>
-
-        <form id="portfolio-contact-form" action="https://api.web3forms.com/submit" method="POST">
-            <!-- Web3Forms configuration -->
-            <input type="hidden" name="access_key" value="9ad83f1c-b7da-42ab-9d20-324465d946c8">
-            <input type="hidden" name="subject" value="New Portfolio Contact!">
-            <input type="checkbox" name="botcheck" style="display: none;">
-            
-            <div class="form-group">
-                <input type="text" id="name" name="name" required placeholder=" ">
-                <label for="name">Name</label>
-            </div>
-            <div class="form-group">
-                <input type="email" id="email" name="email" required placeholder=" ">
-                <label for="email">Email</label>
-            </div>
-            <div class="form-group">
-                <textarea id="message" name="message" required minlength="10" placeholder=" "></textarea>
-                <label for="message">Message</label>
-            </div>
-            <button type="submit" id="submit-btn" class="btn" style="width: fit-content; border-radius: 30px; padding: 0.6rem 1.5rem; font-size: 0.85rem; cursor: pointer;">Send Message</button>
-        </form>
-    </section>
-
-    <!-- Footer -->
-    <footer style="padding: 2rem 5%; border-top: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
-        <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0; font-family: monospace;">
-            &copy; 2026 Aarti Sharma.
-        </p>
-        <div style="display: flex; gap: 1.5rem;">
-            <a href="https://github.com/Aarti-Sharma05" target="_blank" style="color: var(--text-muted); font-family: monospace; font-size: 0.85rem;">GitHub</a>
-            <a href="https://www.linkedin.com/in/aarti-sharma-71983b2a1/" target="_blank" style="color: var(--text-muted); font-family: monospace; font-size: 0.85rem;">LinkedIn</a>
-            <a href="mailto:aartipokhrel05@gmail.com" style="color: var(--text-muted); font-family: monospace; font-size: 0.85rem;">Email</a>
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span>&copy; 2026 Aarti Sharma</span>
+            <a href="#home" class="footer-top-link">Back to top &uarr;</a>
         </div>
     </footer>
-
 </body>
+
 </html>
